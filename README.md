@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
@@ -19,6 +20,10 @@ View your app in AI Studio: https://ai.studio/apps/3a78ef1e-56f7-4c80-b2e7-04b40
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+=======
+# smart_finance_tracking
+its a smart finance track to keep record of incomes and saving
+>>>>>>> ed19f3a85c098df3a9054e479c0a8db2d3479ddc
 =======
 # smart_finance_tracking
 its a smart finance track to keep record of incomes and saving
